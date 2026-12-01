@@ -59,6 +59,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "aoc2026"
+version = "0.1.0"
+dependencies = [
+ "rustc-hash 2.1.0",
+ "util",
+]
+
+[[package]]
 name = "approx"
 version = "0.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
