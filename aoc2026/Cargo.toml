@@ -8,3 +8,4 @@ edition = "2024"
 [dependencies]
 util.workspace = true
 rustc-hash = "2.1"
+euclid = "0.22"

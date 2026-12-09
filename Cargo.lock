@@ -62,6 +62,7 @@ dependencies = [
 name = "aoc2026"
 version = "0.1.0"
 dependencies = [
+ "euclid",
  "rustc-hash 2.1.0",
  "util",
 ]
