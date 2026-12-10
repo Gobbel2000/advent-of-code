@@ -43,7 +43,7 @@ name = "aoc2024"
 version = "0.1.0"
 dependencies = [
  "euclid",
- "priority-queue 2.1.1",
+ "priority-queue 2.7.0",
  "regex",
  "rustc-hash 2.1.0",
  "util",
@@ -63,6 +63,7 @@ name = "aoc2026"
 version = "0.1.0"
 dependencies = [
  "euclid",
+ "priority-queue 2.7.0",
  "rustc-hash 2.1.0",
  "util",
 ]
@@ -484,13 +485,13 @@ dependencies = [
 
 [[package]]
 name = "priority-queue"
-version = "2.1.1"
+version = "2.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "714c75db297bc88a63783ffc6ab9f830698a6705aa0201416931759ef4c8183d"
+checksum = "93980406f12d9f8140ed5abe7155acb10bb1e69ea55c88960b9c2f117445ef96"
 dependencies = [
- "autocfg",
  "equivalent",
  "indexmap 2.7.0",
+ "serde",
 ]
 
 [[package]]

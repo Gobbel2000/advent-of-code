@@ -9,3 +9,4 @@ edition = "2024"
 util.workspace = true
 rustc-hash = "2.1"
 euclid = "0.22"
+priority-queue = "2.7"
